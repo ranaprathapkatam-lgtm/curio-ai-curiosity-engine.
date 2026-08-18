@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08070b">
+  <meta name="description" content="CURIO — AI Curiosity Engine turns short-form scrolling into useful next-step technology curiosity.">
+  <title>CURIO — AI Curiosity Engine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="cursor-dot"></div><div class="cursor-ring"></div><div class="cursor-label">EXPLORE</div>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="bg-logo ig">◎</div><div class="bg-logo yt">▶</div><div class="grid-noise"></div>
+
+  <div class="app">
+    <aside class="sidebar">
+      <button class="brand interactive" data-go="dashboard" aria-label="Go to dashboard">
+        <span class="brain-mark">🧠</span><span>CURIO</span>
+      </button>
+      <small class="subbrand">AI CURIOSITY ENGINE</small>
+      <nav>
+        <button class="nav active interactive" data-go="dashboard">⌂ <span>Dashboard</span></button>
+        <button class="nav interactive" data-go="explore">✦ <span>Explore</span></button>
+        <button class="nav interactive" data-go="curiosity">◈ <span>Curiosity</span></button>
+        <button class="nav interactive" data-go="history">◷ <span>Watch History</span></button>
+        <button class="nav interactive" data-go="profile">◉ <span>Profile</span></button>
+      </nav>
+      <div class="side-bottom">
+        <span class="online"></span> Model online
+        <div class="side-note">Passive scrolling → active curiosity.</div>
+        <div class="side-mini"><span>LIVE SIGNAL</span><b id="sideSignal">87%</b></div>
+      </div>
+    </aside>
+
+    <main id="dashboard">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu interactive" id="mobileMenu">☰</button>
+          <div class="breadcrumb"><span>CURIO</span><i>/</i><b>Personal intelligence</b></div>
+        </div>
+        <div class="top-actions">
+          <div class="search-wrap">
+            <span>⌕</span><input id="searchInput" class="search-input" placeholder="Search your curiosity..." autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </div>
+          <button class="icon-btn interactive" id="themeToggle" title="Toggle appearance">◐</button>
+          <button class="score interactive" id="refresh">● Curiosity <b id="score">89</b></button>
+          <button class="avatar interactive" data-go="profile">A</button>
+          <button class="chat-open interactive" id="chatOpen">✦ Ask Curio</button>
+        </div>
+      </header>
+
+      <section class="hero section-reveal" id="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> CONTEXT-AWARE RECOMMENDATION AGENT</div>
+          <h1>Your scroll has a <span>pattern.</span><br>Curio finds the <span>next one.</span></h1>
+          <p>CURIO doesn't simply recommend what you watched. It understands the context behind your interactions and predicts what you could become curious about next.</p>
+          <div class="hero-actions">
+            <button class="primary interactive" id="heroExplore">Explore my curiosity <span>→</span></button>
+            <button class="hero-link interactive" id="howItWorks">How it works <span>↗</span></button>
+          </div>
+          <div class="hero-proof"><span>8</span> signals analyzed <i>•</i><span id="heroTopics">7</span> interests inferred <i>•</i><span>1</span> next curiosity</div>
+        </div>
+        <div class="brain-orbit">
+          <div class="orbit orbit-1"></div><div class="orbit orbit-2"></div>
+          <div class="brain-glow">🧠</div>
+          <div class="node n1">JAVA</div><div class="node n2">AI</div><div class="node n3">CAREER</div><div class="node n4">HLD</div>
+          <div class="orbit-caption"><small>LIVE INFERENCE</small><b>SOFTWARE<br>ENGINEERING</b><span>91% confidence</span></div>
+        </div>
+      </section>
+
+      <section class="bento section-reveal" id="recent">
+        <div class="bento-title"><div><small>INPUT SIGNALS</small><h2>Recently Watched</h2><p>Eight different scrolls. One deeper pattern.</p></div><button class="ghost interactive" id="shuffle">↻ Refresh signals</button></div>
+        <div class="recent" id="recentGrid"></div>
+      </section>
+
+      <section class="insight-strip section-reveal">
+        <div class="insight-main">
+          <div class="eyebrow">✦ SEMANTIC INFERENCE</div>
+          <h2>Not <em>Java</em>. Not <em>AI</em>. The pattern is <span>Software Engineering.</span></h2>
+          <p>Curio connects high-retention content across different formats instead of matching a single keyword.</p>
+          <div class="evidence" id="evidence"></div>
+        </div>
+        <div class="confidence-ring"><div><strong id="inferenceConfidence">91</strong><span>%</span><small>inference</small></div></div>
+      </section>
+
+      <section class="section panel analysis section-reveal" id="curiosity">
+        <div class="head"><div><small>SEMANTIC INTEREST ANALYSIS</small><h2>What your recent history says about you</h2><p>Interest is weighted by watch depth, repeat signals, saves and contextual similarity.</p></div><span class="live">LIVE</span></div>
+        <div class="analysis-body"><div class="chart-shell"><canvas id="chart"></canvas><div class="chart-hover" id="chartHover"></div></div><div id="interests" class="interest-list"></div></div>
+      </section>
+
+      <section class="section next-curiosity section-reveal" id="recommend">
+        <div class="head"><div><small>AGENT DECISION</small><h2>Your Next Curiosity</h2><p>The recommendation should feel like a natural next question, not a repeat.</p></div><button class="ghost interactive" id="next">Next recommendation →</button></div>
+        <div id="recommendCard"></div>
+      </section>
+
+      <section class="section lower bento-two section-reveal">
+        <div class="panel explore" id="explore">
+          <div class="head compact"><div><small>DISCOVERY</small><h2>Explore Reels</h2></div><span class="source-pill">● LIVE FEED</span></div>
+          <div class="filters" id="filters"></div>
+          <div class="explore-grid" id="exploreGrid"></div>
+        </div>
+        <div class="panel history" id="history">
+          <div class="head compact"><div><small>BEHAVIOR LOOP</small><h2>Watch History</h2></div><span class="count" id="historyCount">0</span></div>
+          <div class="history-filters"><button class="hf active interactive" data-hf="All">All</button><button class="hf interactive" data-hf="Technology">Tech</button><button class="hf interactive" data-hf="Entertainment">Fun</button><button class="hf interactive" data-hf="Education">Learn</button></div>
+          <div id="historyList"></div>
+        </div>
+      </section>
+
+      <section class="section lower section-reveal">
+        <div class="panel quality" id="quality">
+          <div class="head compact"><div><small>QUALITY GUARDRAIL</small><h2>Curio knows when to say no.</h2></div><span class="reject">NOT RECOMMENDED</span></div>
+          <div id="hype"></div>
+        </div>
+        <div class="panel journey-panel">
+          <div class="head compact"><div><small>INTEREST EVOLUTION</small><h2>Curiosity Journey</h2></div><span class="source-pill">5 stages</span></div>
+          <div class="journey" id="journey"></div>
+        </div>
+      </section>
+
+      <section class="section pulse-panel section-reveal">
+        <div class="pulse-head"><div><small>CURIO PULSE</small><h2>How your curiosity is evolving</h2></div><div class="pulse-live"><span></span> Updating from interaction signals</div></div>
+        <div class="pulse-map" id="pulseMap"></div>
+      </section>
+
+      <section class="section profile panel section-reveal" id="profile">
+        <div class="profile-avatar">A</div><div><small>YOUR PROFILE</small><h2>Alex · Technology Explorer</h2><p>Curio adapts to what you actually engage with — not what you say you like.</p></div>
+        <div class="mini-metric">Reels analyzed <b id="reelsAnalyzed">87</b></div><div class="mini-metric">Topics explored <b id="topicsExplored">14</b></div>
+      </section>
+      <footer>CURIO <span>·</span> AI Curiosity Engine <span>·</span> Designed to turn scrolling into discovery.</footer>
+    </main>
+  </div>
+
+  <div class="command" id="command"><div class="command-box"><div class="command-top"><span>⌘</span><input id="commandInput" placeholder="Jump to a CURIO surface..."><kbd>ESC</kbd></div><div class="command-results"><button class="command-item interactive" data-go="recent">Recently watched <span>⌁</span></button><button class="command-item interactive" data-go="curiosity">Interest intelligence <span>⌁</span></button><button class="command-item interactive" data-go="recommend">Next curiosity <span>⌁</span></button><button class="command-item interactive" data-go="explore">Explore technology <span>⌁</span></button></div></div></div>
+
+  <div class="chat" id="chat"><div class="chat-head"><div><b>✦ Curio AI</b><small>Context-aware assistant</small></div><button class="close interactive" id="chatClose">×</button></div><div class="messages" id="messages"></div><div class="suggestions"><button class="chip interactive" data-q="why">Why this recommendation?</button><button class="chip interactive" data-q="interests">What are my strongest interests?</button><button class="chip interactive" data-q="next">What should I learn next?</button><button class="chip interactive" data-q="journey">Show my curiosity journey.</button></div><form id="chatForm"><input id="chatInput" placeholder="Ask Curio anything..."><button class="send interactive">↑</button></form></div>
+
+  <div class="modal" id="modal"><div class="backdrop"></div><div class="player"><button class="close modal-x interactive" id="modalClose">×</button><div class="player-image" id="playerImage"><div class="player-gradient"></div><div class="player-play-hint">▶</div></div><div class="controls"><button class="play interactive" id="play">▶</button><div class="progress"><span id="progress"></span></div><span id="time">00:00</span></div><div class="player-info" id="playerInfo"></div></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

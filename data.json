@@ -1,0 +1,40 @@
+{
+  "app":{"name":"CURIO","student":"Alex","curiosityScore":89,"tagline":"Discover what you could become curious about next"},
+  "recentReels":[
+    {"id":"r1","category":"Java","type":"Technology","title":"POV: When Your Java Code Works on the First Try 😂","creator":"CodeLaughs","watch":95,"views":"1.2M","duration":"0:34","liked":false,"saved":false,"image":"https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=85"},
+    {"id":"r2","category":"Career","type":"Technology","title":"A Day in the Life of a Software Engineer","creator":"BuildInPublic","watch":92,"views":"842K","duration":"0:48","liked":true,"saved":false,"image":"https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85"},
+    {"id":"r3","category":"Entertainment","type":"Entertainment","title":"POV: One More Episode 😭","creator":"DailyDose","watch":78,"views":"3.8M","duration":"0:29","liked":true,"saved":false,"image":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=85"},
+    {"id":"r4","category":"Dance","type":"Entertainment","title":"30 Second Trending Dance Challenge","creator":"MoveDaily","watch":73,"views":"2.1M","duration":"0:30","liked":false,"saved":false,"image":"https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=900&q=85"},
+    {"id":"r5","category":"Music","type":"Entertainment","title":"Acoustic Cover — Live Session 🎤","creator":"RoomSessions","watch":82,"views":"1.5M","duration":"0:52","liked":false,"saved":true,"image":"https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=900&q=85"},
+    {"id":"r6","category":"Cooking","type":"Lifestyle","title":"5-Minute Spicy Garlic Noodles 🍜","creator":"QuickKitchen","watch":88,"views":"5.4M","duration":"0:41","liked":true,"saved":true,"image":"https://images.unsplash.com/photo-1557872943-16a5ac26437e?auto=format&fit=crop&w=900&q=85"},
+    {"id":"r7","category":"Education","type":"Science","title":"How Black Holes Actually Work 🌌","creator":"MinuteScience","watch":96,"views":"4.7M","duration":"0:57","liked":false,"saved":true,"image":"https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=85"},
+    {"id":"r8","category":"AI","type":"Technology","title":"How ChatGPT Generates an Answer 🤖","creator":"AI Explained","watch":90,"views":"2.9M","duration":"0:51","liked":true,"saved":false,"image":"https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85"}
+  ],
+  "interests":[
+    {"name":"Software Engineering","value":91,"trend":7,"reason":"Strong retention across Java, developer career and coding content."},
+    {"name":"AI","value":82,"trend":9,"reason":"High completion on AI explainers and curiosity around how systems work."},
+    {"name":"Programming","value":76,"trend":4,"reason":"Repeated interaction with code, interviews and developer humor."},
+    {"name":"Career","value":68,"trend":6,"reason":"Positive response to software-engineering lifestyle content."},
+    {"name":"Education","value":54,"trend":3,"reason":"You save explainers when they connect to a real concept."},
+    {"name":"Hardware","value":42,"trend":-2,"reason":"Some interest, but weaker repeat engagement."},
+    {"name":"Entertainment","value":36,"trend":-4,"reason":"You watch it, but your strongest signals are elsewhere."}
+  ],
+  "recommendations":[
+    {"id":"rec1","category":"HLD","difficulty":"Intermediate","confidence":87,"education":92,"engagement":91,"title":"How Netflix Handles Millions of Users","subtitle":"System design without the buzzwords","reason":"You interacted with Java, coding interviews, developer lifestyle and AI. Curio inferred a broader software-engineering interest and chose system design as a natural next curiosity.","image":"https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=85"},
+    {"id":"rec2","category":"Backend","difficulty":"Beginner","confidence":82,"education":89,"engagement":88,"title":"How APIs Work in Real Applications","subtitle":"From a button click to a backend response","reason":"Your programming signals are strong, so APIs are a practical bridge from code to real software systems.","image":"https://images.unsplash.com/photo-1555066931-4365d14bab97?auto=format&fit=crop&w=1200&q=85"},
+    {"id":"rec3","category":"Cloud","difficulty":"Intermediate","confidence":78,"education":86,"engagement":84,"title":"Why Caching Makes Apps Feel Fast","subtitle":"Redis explained in under a minute","reason":"Your developer and hardware interactions suggest curiosity about performance and how systems become faster.","image":"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=85"}
+  ],
+  "explore":[
+    {"id":"e1","category":"AI","title":"What Really Happens Inside an LLM?","image":"https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=900&q=85"},
+    {"id":"e2","category":"DSA","title":"Binary Search in 45 Seconds","image":"https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"},
+    {"id":"e3","category":"Java","title":"HashMap: What Is Actually Happening?","image":"https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=85"},
+    {"id":"e4","category":"HLD","title":"Design a URL Shortener","image":"https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=85"},
+    {"id":"e5","category":"Cybersecurity","title":"How Phishing Tricks Humans","image":"https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=85"},
+    {"id":"e6","category":"Cloud","title":"What a Cloud Region Actually Is","image":"https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=85"},
+    {"id":"e7","category":"Hardware","title":"Why Laptop Cooling Matters","image":"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"},
+    {"id":"e8","category":"Career","title":"How Engineers Think Through Ambiguous Problems","image":"https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"}
+  ],
+  "journey":["Programming","Backend Development","System Design","Distributed Systems","Cloud & Scalability"],
+  "hype":{"title":"10 AI Tools That Will Get You a Job 🤯","match":89,"education":34,"credibility":41,"risk":93,"reason":"High topic relevance, but the guaranteed-job framing is exaggerated and the learning value is weak."},
+  "chat":{"greeting":"I analyzed your recent scroll. Your strongest signal is software engineering, with AI becoming a fast-growing curiosity.","why":"I connected your high-retention Java, coding-interview, developer-career and AI interactions. The shared concept is software engineering, so I moved one step deeper into system design.","interests":"Your top interests are Software Engineering (91%), AI (82%), Programming (76%) and Career (68%). Entertainment is present, but its engagement signal is weaker.","next":"Your next likely curiosity is System Design. A good progression is APIs → caching → system design → distributed systems.","journey":"Your curiosity is moving from programming fundamentals toward backend systems, system design and cloud-scale thinking."}
+}
